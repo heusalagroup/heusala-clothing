@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Shop — Heusala</title>
+    <meta name="description" content="Shop Heusala: sustainable business wear for men and women." />
+    <link rel="stylesheet" href="./assets/css/styles.css" />
+  </head>
+  <body>
+    <div id="site-header"></div>
+
+    <main id="main" class="container page">
+      <div class="shop-layout">
+        <aside class="card filters">
+          <h2>Filters</h2>
+          <div class="group">
+            <label for="q">Search</label>
+            <input id="q" type="search" placeholder="Navy, tweed, unlined…" autocomplete="off" />
+          </div>
+          <div class="group">
+            <label for="gender">Gender</label>
+            <select id="gender">
+              <option value="">All</option>
+              <option value="men">Men</option>
+              <option value="women">Women</option>
+              <option value="unisex">Unisex</option>
+            </select>
+            <div class="hint">Tip: use the header “Shop Men / Shop Women” to jump quickly.</div>
+          </div>
+          <div class="group">
+            <label for="category">Category</label>
+            <select id="category">
+              <option value="">All</option>
+            </select>
+          </div>
+          <div class="group">
+            <label for="color">Color</label>
+            <select id="color">
+              <option value="">All</option>
+            </select>
+          </div>
+          <div class="group">
+            <label for="fabric">Fabric</label>
+            <select id="fabric">
+              <option value="">All</option>
+            </select>
+          </div>
+          <div class="group">
+            <label for="function">Function</label>
+            <select id="function">
+              <option value="">All</option>
+            </select>
+            <div class="hint">Travel-ready, wrinkle-resistant, stretch, unlined</div>
+          </div>
+          <div class="group">
+            <label for="size">Size</label>
+            <select id="size">
+              <option value="">All</option>
+            </select>
+            <div class="hint">Numeric sizes are EU sizing. Accessories are One size.</div>
+          </div>
+          <div class="group">
+            <label>Price (€)</label>
+            <div class="row">
+              <input id="min" type="number" inputmode="numeric" placeholder="Min" />
+              <input id="max" type="number" inputmode="numeric" placeholder="Max" />
+            </div>
+          </div>
+          <div class="group">
+            <button class="btn block" type="button" id="reset">Reset filters</button>
+          </div>
+        </aside>
+
+        <section>
+          <div class="shop-top">
+            <div class="title">
+              <h1 id="shopTitle">Shop</h1>
+              <p id="shopDesc">Modern business wear with classic restraint.</p>
+            </div>
+            <div class="actions">
+              <label class="sr-only" for="sort">Sort</label>
+              <select id="sort">
+                <option value="featured">Featured</option>
+                <option value="price_asc">Price: low → high</option>
+                <option value="price_desc">Price: high → low</option>
+                <option value="name_asc">Name: A → Z</option>
+              </select>
+              <span class="pill"><span class="dot" aria-hidden="true"></span> <span id="count">0</span> items</span>
+            </div>
+          </div>
+
+          <div class="products" id="grid" aria-live="polite"></div>
+          <div class="spacer16"></div>
+          <div class="subtle" id="empty" hidden>No products match these filters.</div>
+        </section>
+      </div>
+    </main>
+
+    <div id="site-footer"></div>
+
+    <script type="module">
+      import { initShell } from "./assets/js/shell.js";
+      import { initShop } from "./assets/js/shop.js";
+      initShell();
+      initShop();
+    </script>
+  </body>
+</html>
+

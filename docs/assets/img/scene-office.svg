@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="rgba(255,255,255,.10)"/>
+      <stop offset="1" stop-color="rgba(255,255,255,.02)"/>
+    </linearGradient>
+  </defs>
+  <!-- Minimal “office” scene placeholder: window grid + desk line -->
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <g stroke="rgba(255,255,255,.10)" stroke-width="2" fill="none">
+    <rect x="110" y="120" width="980" height="520" rx="22"/>
+    <path d="M110 292h980M110 464h980"/>
+    <path d="M355 120v520M600 120v520M845 120v520"/>
+  </g>
+  <g stroke="rgba(255,255,255,.09)" stroke-width="3" fill="none">
+    <path d="M120 720h960" />
+    <path d="M220 720v40M980 720v40" />
+  </g>
+</svg>
+

@@ -1,0 +1,193 @@
+MODEL gpt-5.2
+MODERATION low
+QUALITY high
+
+PROMPT Create cohesive brand-and-ecommerce imagery for a premium sustainable businesswear brand named HEUSALA. The style blends British and Scottish tailoring heritage with Nordic and Finnish minimalism, but the first impression is softer than a traditional suit, built for breathing, stretching, and daily wear. The mood is quiet capability, like someone who looks completely normal in a modern city yet is always ready to move, with practical features that only reveal themselves up close, such as a phone pocket that truly fits a modern device, a passport pocket, and a concealed zip that disappears into a seam. Avoid anything flashy, costume-like, or obviously tactical, and avoid over-engineered techwear aesthetics. Keep the palette grounded in dark neutrals such as charcoal, graphite, and navy, with pine green reserved primarily for fine-gauge crewneck knitwear as a recurring signature, and deep burgundy reserved for tiny garment details only, like a pull tab, a stitch bar tack, or a lace tip. Emphasize honest natural textures such as wool, suede or nubuck, brushed metal, and matte paper. Use bright Nordic daylight or clean daylight-like studio light so everything feels real, wearable, and contemporary, with gentle shadows and generous negative space. Do not include text unless it is explicitly requested for logos or badges, and when text is requested it must be perfectly legible and undistorted. When BACKGROUND is transparent, render true alpha with no baked-in white.
+
+SIZE 1536x1024
+BACKGROUND transparent
+ASSET brand_wordmark_black.png A transparent wordmark logo reading “HEUSALA” in refined, high-contrast serif lettering that feels like modern tailoring heritage, all caps, black ink, crisp kerning, no extra symbols, centered with generous breathing room.
+
+SIZE 1536x1024
+BACKGROUND transparent
+ASSET brand_wordmark_white.png A transparent wordmark logo reading “HEUSALA” in the same refined serif lettering, all caps, pure white ink, centered with identical proportions to the black version, no glow, no bevel.
+
+SIZE 1024x1024
+BACKGROUND transparent
+ASSET brand_monogram_h_mark.png A transparent monogram icon formed as a minimalist geometric “H” with slightly rounded corners and one extremely subtle stitch-like cue, rendered in black with a tiny deep-burgundy notch detail that feels like a private signature.
+
+SIZE 1024x1024
+BACKGROUND transparent
+ASSET brand_favicon_128.png A transparent favicon-style icon using the simplified “H” monogram, high contrast and clean enough to read at small sizes, centered with ample padding.
+
+SIZE 1024x1024
+BACKGROUND transparent
+ASSET brand_seal_round.png A transparent circular seal badge reading “HEUSALA • HELSINKI” around the ring in a clean sans-serif, with the monogram H centered, black ink, minimal and stamp-like, no grunge texture.
+
+SIZE 1024x1024
+BACKGROUND transparent
+ASSET ui_icon_sustainability_leaf.png A transparent monochrome icon of a single minimalist leaf with a subtle vein line, matching the brand’s stroke weight and calm geometry.
+
+SIZE 1024x1024
+BACKGROUND transparent
+ASSET ui_icon_traceable_wool.png A transparent monochrome icon combining a wool spool and a small path line that suggests traceability, balanced and minimal with consistent line thickness.
+
+SIZE 1024x1024
+BACKGROUND transparent
+ASSET ui_icon_repair_alterations.png A transparent monochrome icon of needle and thread crossing a small blazer silhouette, simple, centered, and visually calm.
+
+SIZE 1024x1024
+BACKGROUND transparent
+ASSET ui_icon_shipping_returns.png A transparent monochrome icon of a box with a circular return arrow, clean lines, no text.
+
+SIZE 1024x1024
+BACKGROUND transparent
+ASSET ui_icon_fair_factory.png A transparent monochrome icon of a small factory with a heart-check mark above it, minimal geometry, no ornament.
+
+SIZE 1024x1024
+BACKGROUND transparent
+ASSET ui_icon_easy_care.png A transparent monochrome icon of a hanger with a droplet and a soft wrinkle line, suggesting easy care without looking techy.
+
+SIZE 1024x1024
+BACKGROUND opaque
+ASSET texture_wool_charcoal_tile.png A seamless opaque tile of close-up charcoal wool with a subtle weave and low-contrast depth, premium and calm, engineered to repeat without visible seams.
+
+SIZE 1024x1024
+BACKGROUND opaque
+ASSET texture_wool_navy_tile.png A seamless opaque tile of deep navy wool with a similar weave scale and softness to the charcoal version, repeating cleanly without seams.
+
+SIZE 1024x1024
+BACKGROUND opaque
+ASSET pattern_subtle_tartan_tile.png A seamless opaque tile of an ultra-subtle tartan suggestion that nods to Scottish heritage without shouting, built on charcoal with faint structural lines so restrained it reads almost like a whisper.
+
+SIZE 1024x1024
+BACKGROUND opaque
+ASSET background_offwhite_paper.png An opaque warm off-white matte paper background with extremely subtle grain, clean and modern, suitable for calm product presentation.
+
+SIZE 1536x1024
+BACKGROUND opaque
+ASSET hero_carousel_01.png An opaque hero banner in bright Nordic daylight featuring one non-famous model in a charcoal soft-tailored blazer over a fine-gauge pine green crewneck, paired with tapered dark trousers and minimal suede or nubuck hiking boots; the styling looks normal and daily-wearable, with quiet readiness hinted by the footwear stance and clean silhouette rather than any obvious tactical cues; leave generous negative space for a headline overlay.
+
+SIZE 1536x1024
+BACKGROUND opaque
+ASSET hero_carousel_02.png An opaque hero banner in bright Nordic daylight featuring one non-famous model in a navy soft-tailored blazer over a fine-gauge pine green crewneck, with the same daily uniform logic and minimal hiking boots; the scene should feel calm, honest, and modern, as if captured on an ordinary weekday morning; leave generous negative space for text overlay.
+
+SIZE 1536x1024
+BACKGROUND opaque
+ASSET hero_carousel_03.png An opaque hero banner in bright Nordic daylight featuring one non-famous model in a graphite blazer and dark trousers, pine green crewneck visible, and minimal hiking boots; include a subtle close-range cue of function such as the outline of a phone pocket that looks natural and invisible; keep the mood quietly confident, not posed.
+
+SIZE 1024x1536
+BACKGROUND opaque
+ASSET hero_home_mobile.png An opaque mobile hero image featuring one non-famous model in the same Heusala daily uniform, centered composition with extra headroom for UI overlay, bright honest daylight, minimal props, calm expression.
+
+SIZE 1536x1024
+BACKGROUND opaque
+ASSET lifestyle_city_harbor.png An opaque lifestyle scene in bright Nordic winter daylight near a generic waterfront walkway with no identifiable landmarks, showing a non-famous model moving naturally in the Heusala uniform, soft tailored layers, pine green crewneck, and minimal hiking boots that look city-normal while clearly capable when you notice the sole.
+
+SIZE 1536x1024
+BACKGROUND opaque
+ASSET lifestyle_meeting_room.png An opaque lifestyle scene in a clean, minimalist meeting room with daylight, showing a non-famous person seated comfortably in soft tailoring and pine green crewneck, conveying authority without stiffness; include a subtle cue of hidden practicality like a clean, invisible pocket seam rather than overt gear.
+
+SIZE 1024x1024
+BACKGROUND opaque
+ASSET detail_hidden_pocket.png An opaque macro detail that reveals a discreet hidden pocket designed for a modern phone, integrated so cleanly it looks like normal tailoring until you look closely; include a tiny deep-burgundy bar tack or pull detail as the signature.
+
+SIZE 1024x1024
+BACKGROUND opaque
+ASSET detail_stretch_panel.png An opaque macro detail showing a subtle stretch gusset or mobility panel integrated into a seam, emphasizing comfort and movement while staying visually simple and tailored.
+
+SIZE 1024x1024
+BACKGROUND opaque
+ASSET detail_buttons_recycled.png An opaque macro detail of matte dark buttons and neat stitching, with material cues that feel honest and durable; include one tiny deep-burgundy stitch detail that reads like a private mark, not decoration.
+
+SIZE 1024x1024
+BACKGROUND opaque
+ASSET detail_lapel_stitching.png An opaque macro detail of lapel pick stitching and clean edges, precise and understated, lit like daylight so the texture reads real and premium.
+
+SIZE 1024x1536
+BACKGROUND opaque
+ASSET product_mens_suit_navy_front.png An opaque studio packshot on solid warm off-white background showing a men’s soft-tailored navy set on an invisible mannequin, modern and daily-wearable rather than formal, with clean lines and subtle comfort cues, minimal shadow, no logos.
+
+SIZE 1024x1536
+BACKGROUND opaque
+ASSET product_mens_suit_navy_back.png An opaque studio packshot of the same navy set, back view, showing clean shoulders, simple venting, and soft structure.
+
+SIZE 1024x1536
+BACKGROUND opaque
+ASSET product_womens_suit_charcoal_front.png An opaque studio packshot on solid warm off-white background showing a women’s charcoal soft-tailored set on an invisible mannequin, modern and comfortable, subtly shaped without being sharp or flashy.
+
+SIZE 1024x1536
+BACKGROUND opaque
+ASSET product_womens_suit_charcoal_back.png An opaque studio packshot of the same women’s charcoal set, back view, clean lines and soft structure.
+
+SIZE 1024x1536
+BACKGROUND opaque
+ASSET product_blazer_graphite_front.png An opaque studio packshot of a graphite blazer alone on warm off-white background, soft tailoring with discreet functional pocket geometry, no branding, minimal shadow.
+
+SIZE 1024x1536
+BACKGROUND opaque
+ASSET product_trousers_charcoal_front.png An opaque studio packshot of charcoal trousers on warm off-white background, tapered and comfortable, crease is present but relaxed, suggesting movement-friendly daily use.
+
+SIZE 1024x1536
+BACKGROUND opaque
+ASSET product_skirt_charcoal_front.png An opaque studio packshot of a charcoal business skirt on warm off-white background, minimal and clean, designed for daily wear.
+
+SIZE 1024x1536
+BACKGROUND opaque
+ASSET product_overcoat_graphite_front.png An opaque studio packshot of a graphite overcoat on warm off-white background, minimalist and weather-practical, soft structure, no flashy details.
+
+SIZE 1024x1024
+BACKGROUND opaque
+ASSET lookbook_grid_4up.png An opaque editorial lookbook grid made of four cohesive images with thin off-white gutters, showing the Heusala uniform across contexts, including one detail macro where the deep burgundy signature appears as a tiny bar tack or pull tab; no text.
+
+SIZE 1536x1024
+BACKGROUND opaque
+ASSET capsule_flatlay.png An opaque flatlay on warm off-white paper background showing the Heusala capsule wardrobe, centered around dark neutral tailoring and one pine green fine-gauge crewneck; include minimal suede or nubuck hiking boots and a crisp heritage leather bag; no logos, calm composition, generous negative space.
+
+SIZE 1536x1024
+BACKGROUND opaque
+ASSET footwear_minimal_hiking_boots_pair.png An opaque studio image on warm off-white background showing a pair of minimal hiking boots in dark brown suede or nubuck with clean understated panels and a grippy outsole; no visible branding; include a tiny deep-burgundy detail like a pull tab or lace tip.
+
+SIZE 1536x1024
+BACKGROUND opaque
+ASSET accessories_heritage_messenger_bag.png An opaque studio product shot of a crisp premium messenger bag in rich brown leather with restrained stitching and brushed metal hardware, timeless and slightly vintage, designed to look like a tool that ages beautifully; no loud branding.
+
+SIZE 1024x1024
+BACKGROUND opaque
+ASSET accessories_bag_detail_hardware.png An opaque macro detail of the bag’s brushed metal hardware and leather grain, lit like daylight, conveying durability and calm elegance; avoid luxury clichés, keep it honest.
+
+SIZE 1024x1024
+BACKGROUND transparent
+ASSET sustainability_badge_made_in_eu.png A transparent badge icon with perfectly legible text “MADE IN EU” in a clean sans-serif within a rounded rectangle, black ink, minimal border, no distortion.
+
+SIZE 1024x1024
+BACKGROUND transparent
+ASSET sustainability_badge_traceable_materials.png A transparent badge icon with perfectly legible text “TRACEABLE MATERIALS” in a clean sans-serif, black ink, minimal border, no distortion.
+
+SIZE 1024x1024
+BACKGROUND transparent
+ASSET sustainability_badge_repair_ready.png A transparent badge icon with perfectly legible text “REPAIR & ALTERATIONS” in a clean sans-serif, black ink, minimal border, no distortion.
+
+SIZE 1536x1024
+BACKGROUND opaque
+ASSET size_guide_illustration.png An opaque minimal line-art illustration on warm off-white background showing a blazer and trousers with measurement arrows, clean consistent stroke, no numbers, calm and instructional.
+
+SIZE 1024x1024
+BACKGROUND opaque
+ASSET hangtag_mockup.png An opaque mockup of a matte off-white hangtag with a small HEUSALA wordmark in black, attached with simple black string to charcoal wool fabric; premium, restrained, real.
+
+SIZE 1024x1024
+BACKGROUND opaque
+ASSET care_label_mockup.png An opaque close-up mockup of an inside care label on fabric with minimal care icons and a small HEUSALA wordmark; clean and legible, no clutter.
+
+SIZE 1536x1024
+BACKGROUND opaque
+ASSET packaging_box_mockup.png An opaque mockup of a minimalist off-white shipping box with subtle paper texture and a centered HEUSALA wordmark in black; include one small deep-burgundy detail such as a tiny pull tab sticker or seal dot to match the brand’s restrained accent logic.
+
+SIZE 1536x1024
+BACKGROUND opaque
+ASSET linkedin_og_preview.png An opaque social preview image with a calm editorial split composition, combining a subtle charcoal textile texture and a cropped view of soft tailoring over a pine green crewneck; include perfectly legible centered text “HEUSALA” and smaller subtext “Ethical Everyday Tailoring” in a clean sans-serif; keep it minimal and high-contrast.
+
+SIZE 1536x1024
+BACKGROUND opaque
+ASSET footer_pattern_divider.png A seamless opaque horizontal divider pattern that is extremely subtle on warm off-white, hinting at heritage structure without looking like a loud pattern, engineered to repeat without seams.

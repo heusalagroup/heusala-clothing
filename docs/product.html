@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Product — Heusala</title>
+    <meta name="description" content="Heusala product details: fit, materials, sustainability, and size guide." />
+    <link rel="stylesheet" href="./assets/css/styles.css" />
+  </head>
+  <body>
+    <div id="site-header"></div>
+
+    <main id="main" class="container page">
+      <div class="product-layout">
+        <section class="gallery" aria-label="Product gallery">
+          <div class="main" aria-label="On model" id="mainImg">
+            <img class="gallery-photo" id="mainPhoto" alt="" decoding="async" />
+            <span class="flag" style="position:absolute; left:12px; top:12px;">On model</span>
+          </div>
+          <div class="thumbs" aria-label="Gallery thumbnails">
+            <div class="thumb"><img class="gallery-photo" id="t1" alt="" loading="lazy" decoding="async" /></div>
+            <div class="thumb"><img class="gallery-photo" id="t2" alt="" loading="lazy" decoding="async" /></div>
+            <div class="thumb"><img class="gallery-photo" id="t3" alt="" loading="lazy" decoding="async" /></div>
+          </div>
+        </section>
+
+        <aside class="product-info">
+          <nav class="breadcrumbs" aria-label="Breadcrumb">
+            <a href="./index.html">Home</a>
+            <span aria-hidden="true">/</span>
+            <a href="./shop.html" id="crumbShop">Shop</a>
+            <span aria-hidden="true">/</span>
+            <span id="crumbProduct" aria-current="page">Product</span>
+          </nav>
+
+          <h1 class="product-title" id="title">Product</h1>
+          <p class="product-sub" id="subtitle"></p>
+          <div class="product-intro" id="intro"></div>
+
+          <div class="price-line">
+            <div class="price" id="price"></div>
+            <span class="chip" id="chipCat"></span>
+            <span class="chip" id="chipColor"></span>
+          </div>
+
+          <div class="options">
+            <div class="row">
+              <div>
+                <label class="sr-only" for="size">Size</label>
+                <select id="size"></select>
+              </div>
+              <div>
+                <label class="sr-only" for="qty">Quantity</label>
+                <select id="qty">
+                  <option value="1">1</option>
+                  <option value="2">2</option>
+                  <option value="3">3</option>
+                </select>
+              </div>
+            </div>
+            <div class="help">
+              <span class="subtle">Need help with fit?</span>
+              <button class="btn small" type="button" id="openSizeGuide">Open size guide</button>
+            </div>
+            <div class="help">
+              <span class="subtle">Shipping &amp; returns</span>
+              <a class="btn small" href="./services.html#returns">View policy</a>
+            </div>
+
+            <div class="grid" style="gap:10px;">
+              <button class="btn primary block" type="button" id="add">Add to cart</button>
+              <button class="btn block" type="button" id="wish">Save to wishlist</button>
+              <div class="error" id="err" hidden></div>
+            </div>
+          </div>
+
+          <div class="divider"></div>
+
+          <div class="notes">
+            <div class="note">
+              <strong>Comfort engineering</strong>
+              <span id="comfort"></span>
+            </div>
+            <div class="note">
+              <strong>Materials & ethics</strong>
+              <span id="ethics"></span>
+            </div>
+          </div>
+
+          <div class="divider"></div>
+
+          <div class="product-spec" id="spec"></div>
+        </aside>
+      </div>
+
+      <div class="spacer20"></div>
+      <section class="two-col">
+        <div>
+          <h2 class="h3">Sustainability</h2>
+          <div class="prose" id="sustain"></div>
+        </div>
+        <div>
+          <h2 class="h3">Service</h2>
+          <div class="prose">
+            <p><strong>Alterations supported</strong>: bring the perfect fit to life.</p>
+            <p><strong>Returns</strong>: try at home and return within 30 days.</p>
+            <p class="subtle">See <a href="./services.html">Services</a> for details.</p>
+          </div>
+        </div>
+      </section>
+
+      <div class="spacer20"></div>
+      <section id="pairingSection" style="display:none;">
+        <h2 class="h3">Pairs well with</h2>
+        <div class="prose" id="pairing"></div>
+      </section>
+    </main>
+
+    <dialog id="sizeGuide">
+      <div class="dialog-head">
+        <div>
+          <h2>Size guide</h2>
+          <div class="subtle" id="sgSub" style="margin-top:4px;"></div>
+        </div>
+        <button class="btn small ghost" type="button" id="sgClose" aria-label="Close">×</button>
+      </div>
+      <div class="dialog-body">
+        <table class="table" id="sgTable"></table>
+        <div class="spacer12"></div>
+        <div class="note-inline">Measurements are garment measurements in cm.</div>
+      </div>
+    </dialog>
+
+    <div id="site-footer"></div>
+
+    <script type="module">
+      import { initShell } from "./assets/js/shell.js";
+      import { initProduct } from "./assets/js/product.js";
+      initShell();
+      initProduct();
+    </script>
+  </body>
+</html>
+
